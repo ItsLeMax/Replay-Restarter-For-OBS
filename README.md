@@ -11,8 +11,7 @@ Restarts the replay buffer when saving a clip to prevent clip overlapping
 ## Setup
 
 1. Download the lua file by clicking on `Replay-Restarter-For-OBS` and the download symbol next to `Raw`.
-![1 0 0-file](https://github.com/user-attachments/assets/26a80734-4de7-478e-8735-6aa2038b2939)\
-![1 0 0-download](https://github.com/user-attachments/assets/58cdfbe9-d311-4d14-a155-26d06fe2031c)
+<img width="268" height="81" alt="1 0 0-download" src="https://github.com/user-attachments/assets/ef729c5b-c64e-4c68-9d9e-c41dfe2ac01b" /><br>
 2. Move the file to a desired location.\
 ![1 0 0-desire](https://github.com/user-attachments/assets/6c8aae59-9ac5-4fc9-bdc7-1e37268da76c)
 3. Head into OBS and `Tools` & `Scripts`.\
